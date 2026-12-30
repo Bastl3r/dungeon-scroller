@@ -3,7 +3,7 @@
    Bump SW_VERSION together with APP_VERSION (index.html) and
    "version" (version.json) for every release so the automatic
    version check in the page, this cache name and version.json
-   always agree.
+   always agree. 
    Strategies:
      - navigations ....... network-first, cached page as offline fallback
      - static assets ..... cache-first (app shell is precached below)
